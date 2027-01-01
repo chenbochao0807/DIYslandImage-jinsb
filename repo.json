@@ -1,0 +1,18 @@
+{
+ "name": "Chenbo Developer 源",
+ "description": "Chenbo Developer 的 jinsb 插件源",
+ "icon": "icon.png",
+ "packages": [
+  {
+   "id": "com.chenbo.shimejiyellow",
+   "name": "Shimeji 黃色小傢伙桌面寵物",
+   "version": "1.0.0",
+   "author": "Chenbo Developer（底層 Skylo）",
+   "section": "主畫面",
+   "description": "桌面寵物 Shimeji 改版：黃色小傢伙在主畫面走路、爬牆、午睡，可抓起丟出。基於 Skylo 的 Shimeji/Sproutling 0.12，Chenbo Developer 改寵物與繁中。",
+   "file": "packages/com.chenbo.shimejiyellow-1.0.0.json",
+   "sha256": "2f7159046a294e651bc5858df9e382dd39be759d856c0823eb476dd3e9e5eb16",
+   "icon": "icons/com.chenbo.shimejiyellow.png"
+  }
+ ]
+}
